@@ -19,7 +19,7 @@ It uses **argumentation-based reasoning** to explain decisions in a transparent 
 ## 🚀 Live Demo
 
 You can try the app here:  
-👉 [michalakis-thesis-v12.onrender.com](https://michalakis-thesis-v12.onrender.com)
+👉 [michalakis-thesis-v13-0vli.onrender.com](https://michalakis-thesis-v13-0vli.onrender.com)
 
 ## 📂 Structure
 
